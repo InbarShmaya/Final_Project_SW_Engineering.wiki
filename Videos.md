@@ -13,4 +13,4 @@ This video sums up the progress we had in the project on the Upper-Bound part on
 In the second video you can find the progress we had in the entire project.
 
 This video sums up the progress we had in the project on both Upper-Bound and Lower-Bound:
-[Second video - YouTube](https://www.youtube.com/watch?v=l3JRv2Cd5LA)
+[Second video - YouTube](https://www.youtube.com/watch?v=sJXt7u5K0RA)
