@@ -1,1 +1,5 @@
-Welcome to the Final_Project_SW_Engineering wiki!
+Welcome to the Final Project in my Software Engineering B.Sc.'s wiki!
+
+You're more than welcome to be impressed by the contents and the results of the research.
+
+I wanted to thank Dr. Zur Luria for the tutoring and guidance.
